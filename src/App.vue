@@ -1,46 +1,33 @@
-<script setup>
-import HelloWorld from './components/HelloWorld.vue'
-import TheWelcome from './components/TheWelcome.vue'
+<script setup lang="ts">
+import ScreenOne from './views/ScreenOne.vue';
+import ScreenTwo from './views/ScreenTwo.vue';
+import ScreenThere from './views/Screenthere.vue';
+import Screenfour from './views/Screenfour.vue';
+import Screenfive from './views/Screenfive.vue';
 </script>
+
 <template>
-  <header>
-    <img alt="Vue logo" class="logo" src="./assets/logo.svg" width="125" height="125" />
-
-    <div class="wrapper">
-      <HelloWorld msg="You did it!" />
-    </div>
-  </header>
-
-  <main>
-    <TheWelcome />
-  </main>
+  <div class="container">
+    <h1>Hello </h1>
+    <ScreenOne class="screen" />
+    <ScreenTwo class="screen" />
+    <ScreenThere class="screen" />
+    <Screenfour class="screen" />
+    <Screenfive class="screen" />
+  </div>
 </template>
 
-<style scoped>
-header {
-  line-height: 1.5;
+<style>
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
 }
 
-.logo {
-  display: block;
-  margin: 0 auto 2rem;
-}
-
-@media (min-width: 1024px) {
-  header {
-    display: flex;
-    place-items: center;
-    padding-right: calc(var(--section-gap) / 2);
-  }
-
-  .logo {
-    margin: 0 2rem 0 0;
-  }
-
-  header .wrapper {
-    display: flex;
-    place-items: flex-start;
-    flex-wrap: wrap;
-  }
+.screen {
+  border: 1px solid black;
+  height: 350px;
+  justify-content: center;
+  padding: 10px;
 }
 </style>
